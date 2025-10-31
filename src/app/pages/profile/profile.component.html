@@ -1,0 +1,12 @@
+<div class="profile">
+  <h1>Привіт, {{ userName }} 👋</h1>
+  <p class="status">Ти — молодець! Продовжуй рух уперед 💪</p>
+
+  <h2>Досягнення</h2>
+  <ul>
+    <li *ngFor="let a of achievements">
+      <span class="icon">{{ a.icon }}</span>
+      <span class="label">{{ a.label }}</span>
+    </li>
+  </ul>
+</div>

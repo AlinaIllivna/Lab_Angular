@@ -1,3 +1,4 @@
+// Стартовий файл. Angular з нього “запускає” додаток і підключає AppModule.
 import { enableProdMode } from '@angular/core';
 import { platformBrowserDynamic } from '@angular/platform-browser-dynamic';
 

@@ -119,6 +119,10 @@
           }
         }
       }
-    }},
-  "defaultProject": "auth-project"
+    }
+  },
+  "defaultProject": "auth-project",
+  "cli": {
+    "analytics": false
+  }
 }

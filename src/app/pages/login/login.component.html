@@ -1,0 +1,13 @@
+<div class="login-form">
+  <h2>Вхід</h2>
+
+  <input [(ngModel)]="email" placeholder="Ім'я користувача" />
+
+  <input [(ngModel)]="password" type="password" placeholder="Пароль" />
+
+  <button (click)="login()">Увійти</button>
+
+  <p *ngIf="errorMessage" style="color: red;">
+    {{ errorMessage }}
+  </p>
+</div>

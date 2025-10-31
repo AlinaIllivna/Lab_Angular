@@ -1,0 +1,9 @@
+<div class="news">
+  <h2>Мотиваційні історії</h2>
+
+  <div class="card" *ngFor="let story of stories">
+    <div class="icon">{{ story.icon }}</div>
+    <h3>{{ story.title }}</h3>
+    <p>{{ story.text }}</p>
+  </div>
+</div>
